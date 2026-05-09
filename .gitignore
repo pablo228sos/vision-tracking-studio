@@ -1,0 +1,43 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Environment variables
+.env
+.env.*
+
+# Streamlit
+.streamlit/secrets.toml
+
+# App workspace and generated files
+workspace/
+outputs/
+inputs/
+datasets/
+frames/
+models/
+runs/
+
+# Large media/model files
+*.mp4
+*.avi
+*.mov
+*.mkv
+*.webm
+*.pt
+*.onnx
+*.engine
+
+# OS/editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
